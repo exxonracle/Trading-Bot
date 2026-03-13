@@ -13,15 +13,17 @@ It supports:
 ## Project Structure
 
 trading_bot/
-  bot/
-    client.py
-    orders.py
-    validators.py
-    logging_config.py
-  cli.py
-  requirements.txt
-  README.md
-  logs/
+│
+├── bot/
+│   ├── client.py
+│   ├── orders.py
+│   ├── validators.py
+│   └── logging_config.py
+│
+├── cli.py
+├── requirements.txt
+├── README.md
+└── logs/
 
 ## Setup
 
